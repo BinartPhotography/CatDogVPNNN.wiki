@@ -1,0 +1,1 @@
+Welcome to the Safe-VPN wiki! Safe-VPN is a vpn that utilizes both Softether and OpenVPN protocol. Pull request are welcomed to improve security and speed for our users when there is a vulnerability or a bug that could ruin a user experience. Thank you for contrubiting towards Safe-VPN! :)
